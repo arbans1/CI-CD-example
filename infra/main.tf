@@ -91,6 +91,10 @@ resource "google_cloud_run_v2_service" "main_service" {
     containers {
       # 최초 배포 시 사용할 기본 이미지. CI/CD 실행 시 덮어쓰임
       image = "us-docker.pkg.dev/cloudrun/container/hello"
+
+      ports {
+        container_port = 8000
+      }
     }
   }
 }
