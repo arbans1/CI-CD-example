@@ -1,0 +1,90 @@
+# Python 바이트코드 파일
+__pycache__/
+*.py[cod]
+*$py.class
+
+# 배포 파일
+*.so
+*.egg
+*.egg-info/
+dist/
+build/
+
+# 가상 환경 (Docker에서 새로 생성하므로 제외)
+.venv/
+venv/
+ENV/
+env/
+
+# IDE 설정 파일
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS 관련 파일
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# Git
+.git/
+.gitignore
+
+# 로그 파일
+*.log
+logs/
+
+# 환경 변수 파일
+.env
+.env.local
+.env.*.local
+
+# 테스트 관련
+.pytest_cache/
+.coverage
+htmlcov/
+.tox/
+.nox/
+
+# Jupyter Notebook
+.ipynb_checkpoints
+
+# pyenv
+.python-version
+
+# Celery
+celerybeat-schedule
+celerybeat.pid
+
+# SageMath
+*.sage.py
+
+# 문서 빌드 출력
+docs/_build/
+
+# PyBuilder
+target/
+
+# mypy
+.mypy_cache/
+.dmypy.json
+dmypy.json
+
+# Pyre type checker
+.pyre/
+
+# 개발 전용 파일
+README.md
+*.md
+.editorconfig
+
+# Docker 관련
+Dockerfile*
+docker-compose*.yml
+.dockerignore
