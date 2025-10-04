@@ -8,3 +8,12 @@ wheels/
 
 # Virtual environments
 .venv
+
+# terraform
+.terraform/
+*.tfstate
+*.tfstate.backup
+crash.log
+*.log
+*.tfvars
+.terraform.lock.hcl
